@@ -1,0 +1,139 @@
+{
+  "investigations": [
+    {
+      "id": "inv-demo-001",
+      "title": "Coastal water quality claim review",
+      "query": "coastal water contamination",
+      "status": "Completed",
+      "created_at": "2026-02-20T14:15:00Z",
+      "sources_count": 5,
+      "claims_count": 3,
+      "summary": "A demonstration review of repeated water-quality claims across public web sources. Similar phrasing is an investigative lead, not evidence of coordination."
+    },
+    {
+      "id": "inv-demo-002",
+      "title": "Harbor closure announcement tracing",
+      "query": "harbor closure announcement",
+      "status": "Completed",
+      "created_at": "2026-02-18T09:30:00Z",
+      "sources_count": 4,
+      "claims_count": 2,
+      "summary": "A sample investigation tracing a public harbor closure notice through articles and source documents."
+    },
+    {
+      "id": "inv-demo-003",
+      "title": "Regional heat advisory coverage",
+      "query": "regional heat advisory",
+      "status": "In review",
+      "created_at": "2026-02-16T11:05:00Z",
+      "sources_count": 3,
+      "claims_count": 2,
+      "summary": "A sample comparison of public reporting about a regional heat advisory."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-001",
+      "title": "Coastal monitoring update: February field report",
+      "domain": "coastwatch.example",
+      "url": "https://coastwatch.example/reports/february-field-update",
+      "type": "Article",
+      "date": "2026-02-19",
+      "reliability": "Primary source",
+      "claims": ["Routine sampling detected elevated readings at two monitored sites."],
+      "investigation_id": "inv-demo-001"
+    },
+    {
+      "id": "src-002",
+      "title": "What the latest shoreline readings do — and don't — tell us",
+      "domain": "civic-science.example",
+      "url": "https://civic-science.example/analysis/shoreline-readings",
+      "type": "Article",
+      "date": "2026-02-20",
+      "reliability": "Secondary reporting",
+      "claims": ["Two shoreline samples exceeded the routine seasonal range."],
+      "investigation_id": "inv-demo-001"
+    },
+    {
+      "id": "src-003",
+      "title": "Community post repeats unverified contamination claim",
+      "domain": "public-forum.example",
+      "url": "https://public-forum.example/posts/shoreline-discussion",
+      "type": "Public post",
+      "date": "2026-02-20",
+      "reliability": "Unverified",
+      "claims": ["All beaches are unsafe this week."],
+      "investigation_id": "inv-demo-001"
+    },
+    {
+      "id": "src-004",
+      "title": "Water quality frequently asked questions",
+      "domain": "regional-health.example",
+      "url": "https://regional-health.example/notices/water-quality-faq",
+      "type": "Official notice",
+      "date": "2026-02-19",
+      "reliability": "Primary source",
+      "claims": ["The advisory applies to two named monitoring locations only."],
+      "investigation_id": "inv-demo-001"
+    },
+    {
+      "id": "src-005",
+      "title": "Harbor authority posts temporary access notice",
+      "domain": "harbor-authority.example",
+      "url": "https://harbor-authority.example/notices/access-update",
+      "type": "Official notice",
+      "date": "2026-02-18",
+      "reliability": "Primary source",
+      "claims": ["A section of the east pier is temporarily closed for repairs."],
+      "investigation_id": "inv-demo-002"
+    },
+    {
+      "id": "src-006",
+      "title": "Local guide explains harbor access changes",
+      "domain": "cityguide.example",
+      "url": "https://cityguide.example/news/harbor-access",
+      "type": "Article",
+      "date": "2026-02-18",
+      "reliability": "Secondary reporting",
+      "claims": ["The east pier closure does not affect the public ferry terminal."],
+      "investigation_id": "inv-demo-002"
+    },
+    {
+      "id": "src-007",
+      "title": "Heat advisory: public safety guidance",
+      "domain": "weather-office.example",
+      "url": "https://weather-office.example/advisories/heat-guidance",
+      "type": "Official notice",
+      "date": "2026-02-16",
+      "reliability": "Primary source",
+      "claims": ["A heat advisory is in effect from noon through 8 p.m."],
+      "investigation_id": "inv-demo-003"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "pat-001",
+      "title": "Similar wording across independent sources",
+      "description": "Two sources use closely related phrasing about elevated shoreline readings.",
+      "severity": "Review",
+      "evidence_count": 2,
+      "investigation_id": "inv-demo-001"
+    },
+    {
+      "id": "pat-002",
+      "title": "Claim scope differs from official notice",
+      "description": "A broad all-beaches statement is not supported by the cited notice, which names two locations.",
+      "severity": "Needs context",
+      "evidence_count": 2,
+      "investigation_id": "inv-demo-001"
+    },
+    {
+      "id": "pat-003",
+      "title": "Repeated link in harbor coverage",
+      "description": "Two articles refer readers to the same public authority notice.",
+      "severity": "Informational",
+      "evidence_count": 3,
+      "investigation_id": "inv-demo-002"
+    }
+  ]
+}
